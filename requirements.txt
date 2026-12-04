@@ -1,0 +1,6 @@
+streamlit>=1.40
+pandas
+cryptography
+google-auth>=2.0
+requests
+google-auth-oauthlib>=1.0   # only needed for authorize_gmail.py
